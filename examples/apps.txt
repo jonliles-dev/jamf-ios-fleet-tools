@@ -1,0 +1,3 @@
+# Bundle IDs to check. Replace with the apps you care about; these are placeholders.
+com.example.clinicalapp
+com.example.messagingapp
